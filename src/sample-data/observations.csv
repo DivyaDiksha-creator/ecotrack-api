@@ -1,0 +1,8 @@
+site_name,species_common,species_scientific,conservation_status,count,recorded_by
+Dartmoor Wetland,Eurasian Otter,Lutra lutra,Endangered,3,Jane Smith
+Dartmoor Wetland,Common Kingfisher,Alcedo atthis,Vulnerable,7,Jane Smith
+Epping Forest Edge,Hedgehog,Erinaceus europaeus,Vulnerable,2,Tom Baker
+Epping Forest Edge,Stag Beetle,Lucanus cervus,Near Threatened,5,Tom Baker
+Norfolk Broads Watch,Marsh Harrier,Circus aeruginosus,Recovered,4,Priya Patel
+Norfolk Broads Watch,Common Crane,Grus grus,Rare,1,Priya Patel
+Unknown Site,Mystery Bird,,, ,
